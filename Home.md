@@ -1,2 +1,3 @@
 # Leverage NLP and Data Analysis on Public Tweet Sentiment and Crime Data
-Members
+Members: Xuhan Zhao, Yiwei Wang, Omar Abu-Rub
+School: Georgia Institute of Technology, Atlanta, Georgia, USA
