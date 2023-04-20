@@ -12,7 +12,7 @@ Evaluation of models' performances is conducted using mean squared error (MSE) a
 | :---: | :---: | :---: | :---: | :---: |
 | Lasso Regression  | 0.54794  | 0.68493  | 0.87671  | 32567.11986  |
 | Gaussian Naive Bayes  | 0.52055  | 0.78082  | 0.87671  | 34938.24657  |
-| K-Nearest Neighbors  | 0.41096  | 0.68493  | 0.86301  | 34196.614  |
+| K-Nearest Neighbors  | 0.41096  | 0.68493  | 0.86301  | 34196.61432  |
 
 | Boston Dataset| Accuracy with $\epsilon=0.05$ | Accuracy with $\epsilon=0.1$ | Accuracy with $\epsilon=0.2$ | MSE  |
 | :---: | :---: | :---: | :---: | :---: |
