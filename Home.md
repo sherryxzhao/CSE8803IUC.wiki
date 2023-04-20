@@ -18,7 +18,7 @@ Evaluation of models' performances is conducted using mean squared error (MSE) a
 | :---: | :---: | :---: | :---: | :---: |
 | Lasso Regression  | 0.23287  | 0.58904  | 0.90410  | 2340.16571  |
 | Gaussian Naive Bayes  | 0.43836  | 0.71233  | 0.91781  | 38243.83562  |
-| K-Nearest Neighbors  | 0.0  | 0.0  | 0.0  | 0.0  |
+| K-Nearest Neighbors  | 0.19178  | 0.56164  | 0.89041  | 2597.03342  |
 
 # Write-up
 link to write-up pdf: [Write-up pdf](https://github.com/sherryxzhao/CSE8803IUC/blob/c4b454aaf12a34af29aaf768003bd8fa561cc6c9/IUC_proposal.pdf)
