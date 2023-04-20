@@ -27,4 +27,4 @@ link to write-up pdf: [Write-up pdf](https://github.com/sherryxzhao/CSE8803IUC/b
 link to software tar-ball files: repo zipped
 
 # Presentation Material
-link to poster: poster pdf
+link to poster: [Poster pdf] (https://github.com/sherryxzhao/CSE8803IUC/blob/6b79d5599d86f4bc0118824ddbff8d2a5864d6ad/IUCProject%20Poster.pdf)
