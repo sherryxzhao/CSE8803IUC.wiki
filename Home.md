@@ -21,7 +21,7 @@ Evaluation of models' performances is conducted using mean squared error (MSE) a
 | K-Nearest Neighbors  | 0.19178  | 0.56164  | 0.89041  | 2597.03342  |
 
 # Write-up
-link to write-up pdf: [Write-up pdf](https://github.com/sherryxzhao/CSE8803IUC/blob/cc63f681a0d0cb8e5090ef0edacf9ad74d59c778/IUC_finalreport.pdf)# 
+link to write-up pdf: [Write-up pdf](https://github.com/sherryxzhao/CSE8803IUC/blob/cc63f681a0d0cb8e5090ef0edacf9ad74d59c778/IUC_finalreport.pdf)
 
 # Software
 link to software tar-ball files: [zipped software file](https://github.com/sherryxzhao/CSE8803IUC/blob/0cb03c337e0375864414c9dd6eae0b79e4de3990/IUCProject.tar.gz)
