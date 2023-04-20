@@ -24,7 +24,7 @@ Evaluation of models' performances is conducted using mean squared error (MSE) a
 link to write-up pdf: [Write-up pdf](https://github.com/sherryxzhao/CSE8803IUC/blob/cc63f681a0d0cb8e5090ef0edacf9ad74d59c778/IUC_finalreport.pdf)# 
 
 # Software
-link to software tar-ball files: repo zipped
+link to software tar-ball files: [zipped software file](https://github.com/sherryxzhao/CSE8803IUC/blob/0cb03c337e0375864414c9dd6eae0b79e4de3990/IUCProject.tar.gz)
 
 # Presentation Material
 link to poster: [Poster pdf](https://github.com/sherryxzhao/CSE8803IUC/blob/45adb25cc4a8c020cc2e83b7f4ab75693389fa59/IUCProject%20Poster.pdf)
